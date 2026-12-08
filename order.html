@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Order | Quenchh Co.</title>
+  <meta name="description" content="Order Quenchh Co. electrolyte ice pops on WhatsApp, or send a bulk enquiry for your team, gym or event.">
+  <meta name="theme-color" content="#137cbd">
+  <meta property="og:title" content="Order | Quenchh Co.">
+  <meta property="og:description" content="Order Quenchh Co. electrolyte ice pops on WhatsApp, or send a bulk enquiry for your team, gym or event.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/bagel-fat-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="wordmark" href="index.html"><img src="assets/logo-white.png" alt="Quenchh Co. home" width="687" height="292"></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="flavours.html">Flavours</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="order.html" aria-current="page">Order</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="court page-head" aria-labelledby="order-title">
+      <svg class="court-lines" viewBox="0 0 1000 600" preserveAspectRatio="none" aria-hidden="true"><rect x="40" y="40" width="920" height="520"/><line x1="500" y1="40" x2="500" y2="560"/><line x1="270" y1="40" x2="270" y2="560"/><line x1="730" y1="40" x2="730" y2="560"/><line x1="270" y1="300" x2="730" y2="300"/></svg>
+      <div class="wrap">
+        <h1 id="order-title">Order and enquiries</h1>
+        <p>Pick your flavours and we'll confirm your order on WhatsApp. Planning something bigger? Use the bulk form below.</p>
+      </div>
+    </section>
+
+    <section class="band" aria-label="Order form and contact details">
+      <div class="wrap order-grid">
+        <form class="panel" id="order-form" novalidate>
+          <h2>Build your order</h2>
+          <ul class="qty-list">
+              <li>
+                <img src="assets/flavours/lemon-thumb.jpg" alt="" width="120" height="180" loading="lazy">
+                <label class="fname" for="q-lemon">Lemon<span class="fprice">₹50</span></label>
+                <div class="stepper">
+                  <button type="button" data-step="-1" data-target="q-lemon" aria-label="Remove one Lemon">−</button>
+                  <input id="q-lemon" name="Lemon" type="number" min="0" max="200" value="0" inputmode="numeric" data-flavour="lemon">
+                  <button type="button" data-step="1" data-target="q-lemon" aria-label="Add one Lemon">+</button>
+                </div>
+              </li>
+              <li>
+                <img src="assets/flavours/orange-thumb.jpg" alt="" width="120" height="180" loading="lazy">
+                <label class="fname" for="q-orange">Orange<span class="fprice">₹50</span></label>
+                <div class="stepper">
+                  <button type="button" data-step="-1" data-target="q-orange" aria-label="Remove one Orange">−</button>
+                  <input id="q-orange" name="Orange" type="number" min="0" max="200" value="0" inputmode="numeric" data-flavour="orange">
+                  <button type="button" data-step="1" data-target="q-orange" aria-label="Add one Orange">+</button>
+                </div>
+              </li>
+              <li>
+                <img src="assets/flavours/mango-thumb.jpg" alt="" width="120" height="180" loading="lazy">
+                <label class="fname" for="q-mango">Mango<span class="fprice">₹50</span></label>
+                <div class="stepper">
+                  <button type="button" data-step="-1" data-target="q-mango" aria-label="Remove one Mango">−</button>
+                  <input id="q-mango" name="Mango" type="number" min="0" max="200" value="0" inputmode="numeric" data-flavour="mango">
+                  <button type="button" data-step="1" data-target="q-mango" aria-label="Add one Mango">+</button>
+                </div>
+              </li>
+              <li>
+                <img src="assets/flavours/litchi-thumb.jpg" alt="" width="120" height="180" loading="lazy">
+                <label class="fname" for="q-litchi">Litchi<span class="fprice">₹50</span></label>
+                <div class="stepper">
+                  <button type="button" data-step="-1" data-target="q-litchi" aria-label="Remove one Litchi">−</button>
+                  <input id="q-litchi" name="Litchi" type="number" min="0" max="200" value="0" inputmode="numeric" data-flavour="litchi">
+                  <button type="button" data-step="1" data-target="q-litchi" aria-label="Add one Litchi">+</button>
+                </div>
+              </li>
+              <li>
+                <img src="assets/flavours/kala-khatta-thumb.jpg" alt="" width="120" height="180" loading="lazy">
+                <label class="fname" for="q-kala-khatta">Kala Khatta<span class="fprice">₹50</span></label>
+                <div class="stepper">
+                  <button type="button" data-step="-1" data-target="q-kala-khatta" aria-label="Remove one Kala Khatta">−</button>
+                  <input id="q-kala-khatta" name="Kala Khatta" type="number" min="0" max="200" value="0" inputmode="numeric" data-flavour="kala-khatta">
+                  <button type="button" data-step="1" data-target="q-kala-khatta" aria-label="Add one Kala Khatta">+</button>
+                </div>
+              </li>
+              <li>
+                <img src="assets/flavours/blue-lagoon-thumb.jpg" alt="" width="120" height="180" loading="lazy">
+                <label class="fname" for="q-blue-lagoon">Blue Lagoon<span class="fprice">₹50</span></label>
+                <div class="stepper">
+                  <button type="button" data-step="-1" data-target="q-blue-lagoon" aria-label="Remove one Blue Lagoon">−</button>
+                  <input id="q-blue-lagoon" name="Blue Lagoon" type="number" min="0" max="200" value="0" inputmode="numeric" data-flavour="blue-lagoon">
+                  <button type="button" data-step="1" data-target="q-blue-lagoon" aria-label="Add one Blue Lagoon">+</button>
+                </div>
+              </li>
+          </ul>
+          <div class="total" aria-live="polite">
+            <span><span id="total-count">0</span> pops</span>
+            <output id="total-price" for="order-form">₹0</output>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="o-name">Your name</label>
+              <input id="o-name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="o-when">When do you need them?</label>
+              <input id="o-when" name="when" type="date">
+            </div>
+          </div>
+          <div class="field">
+            <label for="o-where">Pickup or delivery place <span class="hint">(our stall, your court, gym or address)</span></label>
+            <input id="o-where" name="where" type="text" required>
+          </div>
+          <div class="field">
+            <label for="o-notes">Notes <span class="hint">(optional)</span></label>
+            <textarea id="o-notes" name="notes"></textarea>
+          </div>
+          <p class="form-error" id="order-error" role="alert"></p>
+          <button class="btn btn-ink" type="submit">Send order on WhatsApp</button>
+        </form>
+
+        <aside class="panel contact-card" aria-labelledby="contact-title">
+          <h2 id="contact-title">Contact us</h2>
+          <dl>
+            <div><dt>WhatsApp and phone</dt><dd><a href="https://wa.me/916362192772" target="_blank" rel="noopener">+91 63621 92772</a></dd></div>
+            <div><dt>Email</dt><dd><a href="mailto:dishanahata1709@gmail.com">dishanahata1709@gmail.com</a></dd></div>
+            <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/quenchh.co/" target="_blank" rel="noopener">@quenchh.co</a></dd></div>
+            <div><dt>Stall</dt><dd>Bannerghatta Road, Bengaluru</dd></div>
+          </dl>
+          <iframe class="map" title="Map of Bannerghatta Road, Bengaluru" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=Bannerghatta+Road,+Bengaluru&output=embed"></iframe>
+        </aside>
+      </div>
+    </section>
+
+    <section class="band band-ice" id="bulk" aria-labelledby="bulk-title">
+      <div class="wrap order-grid">
+        <div>
+          <h2 id="bulk-title">Bulk and event enquiries</h2>
+          <p class="lede">For tournaments, team sessions, gyms, college fests and corporate events.</p>
+          <p>Tell us the date, the place and roughly how many pops you need. We'll email you back with availability and pricing.</p>
+        </div>
+        <form class="panel" id="bulk-form" action="https://formsubmit.co/dishanahata1709@gmail.com" method="POST">
+          <input type="hidden" name="_subject" value="New bulk enquiry from the Quenchh Co. website">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_next" id="bulk-next" value="">
+          <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+          <div class="field-row">
+            <div class="field">
+              <label for="b-name">Your name</label>
+              <input id="b-name" name="Name" type="text" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="b-org">Club, gym or event</label>
+              <input id="b-org" name="Organisation" type="text">
+            </div>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="b-email">Email</label>
+              <input id="b-email" name="email" type="email" autocomplete="email" required>
+            </div>
+            <div class="field">
+              <label for="b-phone">Phone</label>
+              <input id="b-phone" name="Phone" type="tel" autocomplete="tel" pattern="[0-9+ ]{10,15}">
+            </div>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="b-date">Event date</label>
+              <input id="b-date" name="Event date" type="date">
+            </div>
+            <div class="field">
+              <label for="b-qty">Roughly how many pops?</label>
+              <select id="b-qty" name="Quantity">
+                <option>25 to 50</option>
+                <option>50 to 100</option>
+                <option>100 to 250</option>
+                <option>More than 250</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="b-msg">Anything else?</label>
+            <textarea id="b-msg" name="Message"></textarea>
+          </div>
+          <button class="btn btn-ink" type="submit">Send enquiry</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div>
+        <a class="wordmark" href="index.html"><img src="assets/logo-white.png" alt="Quenchh Co." width="687" height="292" loading="lazy"></a>
+        <p>Electrolyte ice pops made in Bangalore. Six flavours, ₹50 each.</p>
+      </div>
+      <div>
+        <h2>Pages</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="flavours.html">Flavours</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="order.html">Order and enquiries</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Get in touch</h2>
+        <ul>
+          <li><a href="https://wa.me/916362192772" target="_blank" rel="noopener">WhatsApp +91 63621 92772</a></li>
+          <li><a href="mailto:dishanahata1709@gmail.com">dishanahata1709@gmail.com</a></li>
+          <li><a href="https://www.instagram.com/quenchh.co/" target="_blank" rel="noopener">Instagram @quenchh.co</a></li>
+          <li>Bannerghatta Road, Bengaluru</li>
+        </ul>
+      </div>
+      <p class="small">© 2026 Quenchh Co. Website built as a student project with the owner's permission.</p>
+    </div>
+  </footer>
+
+  <!--<a class="wa-float" href="https://wa.me/916362192772?text=Hi%20Quenchh%20Co!%20I%27d%20like%20to%20order%20some%20ice%20pops." target="_blank" rel="noopener" aria-label="Chat with Quenchh Co on WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.5 2 2 6.1 2 11.2c0 2.6 1.2 5 3.2 6.6L4.5 22l4.3-2.3c1 .3 2.1.4 3.2.4 5.5 0 10-4.1 10-9.2S17.5 2 12 2zm-4 10.4a1.3 1.3 0 1 1 0-2.6 1.3 1.3 0 0 1 0 2.6zm4 0a1.3 1.3 0 1 1 0-2.6 1.3 1.3 0 0 1 0 2.6zm4 0a1.3 1.3 0 1 1 0-2.6 1.3 1.3 0 0 1 0 2.6z"/></svg><span>Chat on WhatsApp</span>
+  </a>-->
+
+  <script src="js/main.js"></script>
+</body>
+</html>
